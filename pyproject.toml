@@ -19,14 +19,14 @@ classifiers = [
     "Topic :: System :: Monitoring",
 ]
 dependencies = [
-    "fastapi==0.163.1",
+    "fastapi==0.165.0",
     "uvicorn==0.54.0",
-    "sqlalchemy[asyncio]==2.1.8",
+    "sqlalchemy[asyncio]==2.1.9",
     "asyncpg==0.32.0",
     "alembic==1.20.1",
     "celery==5.7.0",
     "mcp==2.3.0",
-    "pydantic==2.14.3",
+    "pydantic==2.14.4",
     "pydantic-settings==2.16.3",
     "redis==8.1.0",
     "prometheus-client==0.26.0",
@@ -44,8 +44,8 @@ Issues = "https://github.com/KalvadTech/taskowl/issues"
 dev = [
     "pytest==9.2.0",
     "pytest-asyncio==1.5.0",
-    "ruff==0.17.5",
-    "ty==0.0.104",
+    "ruff==0.17.6",
+    "ty==0.0.108",
     "aiosqlite==0.22.1",
 ]
 docs = [
