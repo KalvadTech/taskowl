@@ -20,7 +20,7 @@ classifiers = [
 ]
 dependencies = [
     "fastapi==0.165.0",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
     "sqlalchemy[asyncio]==2.1.9",
     "asyncpg==0.32.0",
     "alembic==1.20.1",
@@ -28,9 +28,9 @@ dependencies = [
     "mcp==2.3.0",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.3",
-    "redis==8.1.0",
+    "redis==8.2.0",
     "prometheus-client==0.26.0",
-    "httpx==0.28.1",
+    "httpx==0.29",
 ]
 
 [project.urls]
@@ -45,7 +45,7 @@ dev = [
     "pytest==9.2.0",
     "pytest-asyncio==1.5.0",
     "ruff==0.17.6",
-    "ty==0.0.108",
+    "ty==0.0.114",
     "aiosqlite==0.22.1",
 ]
 docs = [
